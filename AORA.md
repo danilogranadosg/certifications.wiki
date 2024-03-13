@@ -1,1 +1,2 @@
 ![AORA - AIML1](https://github.com/danilogranadosg/certifications/assets/147671001/ad27026f-c53b-476f-b812-900f463f1e2a)
+![AORA-AIEG1](https://github.com/danilogranadosg/certifications/assets/147671001/f16420c6-7440-4ae8-a4df-af948a6eb16b)
