@@ -10,3 +10,4 @@
 ![5GSEC_R02_Certificate_page1](https://github.com/danilogranadosg/certifications/assets/147671001/a12a334b-bb3c-47d9-8768-d95eecb248cf)
 ![IOT45_R02_Certificate1](https://github.com/danilogranadosg/certifications/assets/147671001/3f9703eb-f037-4070-b673-d67e3a7c0cf7)
 ![5GRA_R021](https://github.com/danilogranadosg/certifications/assets/147671001/f0e9fa41-ff89-42eb-bb40-2fed7fb9eabd)
+![MANO_Certificate1](https://github.com/danilogranadosg/certifications/assets/147671001/e4b915f6-4368-4fad-a800-494bea02d5f7)
