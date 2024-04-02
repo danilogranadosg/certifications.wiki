@@ -3,3 +3,4 @@
 ![AORA-NLPF1](https://github.com/danilogranadosg/certifications/assets/147671001/c80df7ab-d58a-4557-a63c-332c51c23900)
 ![AORA Int_ORAN](https://github.com/danilogranadosg/certifications/assets/147671001/22ce8199-6828-460b-a940-4651b38882a5)
 ![AORA-ORAN-A](https://github.com/danilogranadosg/certifications/assets/147671001/d76a02af-a197-4322-b933-9eef41b476b9)
+![AORA-RIC1](https://github.com/danilogranadosg/certifications/assets/147671001/43b674f8-1278-4c14-bb40-bf8f33b4607d)
